@@ -1,3 +1,7 @@
+# StackBlitz runs pnpm 8. It stops on a workspace file without this field.
+packages:
+  - .
+
 # pnpm 11 reads these settings from this file, not from package.json.
 allowBuilds:
   "@parcel/watcher": true
