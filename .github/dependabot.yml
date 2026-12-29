@@ -1,0 +1,17 @@
+version: 2
+updates:
+  # One pull request per Shopware Frontends release. CI on it shows whether
+  # this template works with the new packages.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    versioning-strategy: "increase"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    allow:
+      - dependency-name: "@shopware/*"
+    groups:
+      shopware-frontends:
+        patterns: ["@shopware/*"]

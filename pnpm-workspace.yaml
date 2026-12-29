@@ -1,0 +1,19 @@
+# pnpm 11 reads these settings from this file, not from package.json.
+allowBuilds:
+  "@parcel/watcher": true
+  esbuild: true
+  oxfmt: true
+  oxlint: true
+  sharp: true
+  vue-demi: true
+
+# Audit fixes for transitive dependencies. shopware/frontends has the same two
+# in its own workspace file. Outside that workspace they do not apply.
+overrides:
+  "tar@<8.0.2": 8.0.2
+  minimatch: 11.0.10
+
+# The guard shopware/frontends uses: no package younger than 3 days.
+minimumReleaseAge: 4320
+minimumReleaseAgeExclude:
+  - "@shopware/*"

@@ -1,0 +1,27 @@
+{
+  "cart": {
+    "title": "Mein Warenkorb",
+    "emptyCartLabel": "Ihr Warenkorb ist leer",
+    "proceedToCheckout": "Zur Kasse",
+    "continueShopping": "Mit dem Einkauf fortfahren",
+    "digital": "Digital",
+    "promotion": "Aktion",
+    "miniCart": {
+      "title": "Mein Warenkorb",
+      "subtotal": "Zwischensumme",
+      "taxEstimation": "Steuern & Versandkosten werden beim Checkout berechnet.",
+      "proceedToCheckout": "Zur Kasse",
+      "goToShoppingCart": "Zum Warenkorb"
+    },
+    "handoff": {
+      "invalid": "Dieser Checkout-Link ist ungültig.",
+      "unavailable": "Der Checkout aus Ihrem KI-Assistenten ist nicht mehr verfügbar. Bitte prüfen Sie Ihren Warenkorb.",
+      "title": "Mit dem Warenkorb Ihres Assistenten fortfahren?",
+      "description": "Ihr KI-Assistent hat einen Warenkorb für diesen Shop vorbereitet. Fahren Sie hier mit dem Checkout fort.",
+      "replaces": "Er ersetzt den Warenkorb in diesem Browser und meldet Sie ab, wenn Sie angemeldet sind.",
+      "continue": "Mit diesem Warenkorb fortfahren",
+      "keepCart": "Meinen Warenkorb behalten",
+      "error": "Der Checkout aus Ihrem KI-Assistenten konnte nicht geladen werden. Bitte versuchen Sie es erneut."
+    }
+  }
+}
