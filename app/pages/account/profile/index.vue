@@ -2,7 +2,7 @@
 import { useRegle } from "@regle/core";
 import { onBeforeMount } from "vue";
 
-const { user, updatePersonalInfo } = useUser();
+const { user, updateProfile } = useUser();
 const { pushSuccess } = useNotifications();
 const { handleApiError } = useApiErrorsResolver("account_profile_form");
 
@@ -54,7 +54,7 @@ async function handleSubmit() {
     } = state.value;
     const basePayload = { firstName, lastName, salutationId, title };
 
-    await updatePersonalInfo(
+    await updateProfile(
       accountType === "business"
         ? {
             ...basePayload,

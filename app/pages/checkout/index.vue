@@ -26,7 +26,7 @@ const { changeProductQuantity, removeItemById, isEmpty, refreshCart, cart } =
 const {
   register,
   refreshUser,
-  updatePersonalInfo,
+  updateProfile,
   user,
   isLoggedIn,
   isGuestSession,
@@ -124,7 +124,7 @@ async function updateCustomerDetails() {
     });
   }
 
-  await updatePersonalInfo({
+  await updateProfile({
     firstName: billingAddress.value.firstName,
     lastName: billingAddress.value.lastName,
     ...(user.value?.salutationId
